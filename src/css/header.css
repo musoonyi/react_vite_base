@@ -1,0 +1,30 @@
+@charset "utf-8";
+/* header */
+
+.header{
+    background-color: #fff;
+    border-bottom: 1px solid #ccc;
+}
+.header .inner{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px;
+    
+}
+.header .inner .logo{
+    font-family: 'PyeongchangPeace';
+    text-transform: uppercase;
+}
+.header .inner .nav{}
+.header .inner .nav .nav_list{
+    display: flex;
+    gap: 20px;
+}
+.header .inner .nav .nav_list li{
+    transition: 0.3s;
+}
+.header .inner .nav .nav_list li:hover{
+    color: pink;
+}
+.header .inner .nav .nav_list li a{}
